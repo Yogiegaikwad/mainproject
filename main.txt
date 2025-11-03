@@ -1,0 +1,2 @@
+This new git repository called "mainproject".
+To do operations on local and remote repository of GitHub like push, pull and fetch.
